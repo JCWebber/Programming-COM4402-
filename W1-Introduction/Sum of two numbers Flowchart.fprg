@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Sum of two numbers Flowchart"/>
+        <attribute name="authors" value="Student"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 01:34:51 PM"/>
+        <attribute name="created" value="U3R1ZGVudDtMQVBUT1AtUUU3VUpUQTY7MjAyNi0xMi0wOTswMToxNzoyMiBQTTszMDk4"/>
+        <attribute name="edited" value="U3R1ZGVudDtMQVBUT1AtUUU3VUpUQTY7MjAyNi0xMi0wOTswMTozNDo1MSBQTTsxOzMyMDc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Real" array="False" size=""/>
+            <declare name="b" type="Real" array="False" size=""/>
+            <declare name="sum" type="Real" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <assign variable="sum" expression="a + b"/>
+            <output expression="sum" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

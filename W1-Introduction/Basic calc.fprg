@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Basic calc"/>
+        <attribute name="authors" value="Student"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 02:31:45 PM"/>
+        <attribute name="created" value="U3R1ZGVudDtMQVBUT1AtUUU3VUpUQTY7MjAyNi0xMi0wOTswMjowMTozNyBQTTszMDk4"/>
+        <attribute name="edited" value="U3R1ZGVudDtMQVBUT1AtUUU3VUpUQTY7MjAyNi0xMi0wOTswMjozMTo0NSBQTTsxOzMyMDg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="operation" type="String" array="False" size=""/>
+            <declare name="num1" type="Real" array="False" size=""/>
+            <declare name="num2" type="Real" array="False" size=""/>
+            <declare name="result" type="Real" array="False" size=""/>
+            <output expression="&quot;please choose to +, -, *, /&quot;" newline="True"/>
+            <input variable="operation"/>
+            <output expression="&quot;enter number&quot;" newline="True"/>
+            <input variable="num1"/>
+            <output expression="&quot;enter number&quot;" newline="True"/>
+            <input variable="num2"/>
+            <if expression="operation = &quot;+&quot;">
+                <then>
+                    <assign variable="result" expression="num1 + num2"/>
+                    <output expression="result" newline="True"/>
+                </then>
+                <else>
+                    <if expression="operation = &quot;-&quot;">
+                        <then>
+                            <assign variable="result" expression="num1 - num2"/>
+                            <output expression="result" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="operation = &quot;*&quot;">
+                                <then>
+                                    <assign variable="result" expression="num1 * num2"/>
+                                    <output expression="result" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="operation = &quot;/&quot;">
+                                        <then>
+                                            <if expression="num2 = 0">
+                                                <then>
+                                                    <output expression="&quot;cannot divide by zero&quot;" newline="True"/>
+                                                </then>
+                                                <else>
+                                                    <assign variable="result" expression="num1 / num2"/>
+                                                    <output expression="result" newline="True"/>
+                                                </else>
+                                            </if>
+                                        </then>
+                                        <else>
+                                            <output expression="&quot;invalid&quot;" newline="True"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
